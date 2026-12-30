@@ -1,0 +1,78 @@
+{
+  "_note": "photo: 사진 파일 경로(assets/people/...) 또는 URL. 현재는 기존 학교 CMS에 올라간 사진 주소를 그대로 씁니다. 사진이 없으면 빈 문자열.",
+  "professor": {
+    "name_ko": "홍슬기",
+    "name_en": "Seul Ki Hong",
+    "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20220811133515e86e0ad3-8b0a-43e3-9fd3-ef64bb6f5bef.jpg",
+    "titles": [
+      "Associate Professor, Dept. of Semiconductor Engineering, Seoul National University of Science and Technology",
+      "Director, Advanced Semiconductor Center"
+    ],
+    "field": "시스템 반도체 소자 / Integration",
+    "email": "skhong@seoultech.ac.kr",
+    "tel": "02-970-9749",
+    "office": "창조관 214-1호",
+    "education": [
+      "2015.08  Ph.D., Electrical Engineering, KAIST",
+      "2011.02  M.S., Electrical Engineering, KAIST",
+      "2009.08  B.S., Electrical Engineering, KAIST"
+    ],
+    "career": [
+      "2026.09 ~  Associate Professor, Dept. of Semiconductor Engineering, SeoulTech",
+      "2026.01 ~  Director, Advanced Semiconductor Center",
+      "2023.09 ~ 2026.08  Department Chair, Dept. of Semiconductor Engineering, SeoulTech",
+      "2022.08 ~ 2026.08  Assistant Professor, Dept. of Semiconductor Engineering, SeoulTech",
+      "2015.09 ~ 2022.07  Samsung Semiconductor R&D Center"
+    ],
+    "projects": [
+      "반도체 첨단 패키징 기업 연계 융합 인재 양성, National Research Foundation of Korea (Jul 2025 ~ Dec 2029)",
+      "Design and implementation of near-sensor computing through the development of memory device and system bonding process technologies, NNFC (Jul 2024 ~ Dec 2026)",
+      "High-reliability silicon bridge heterogeneous packaging technology for high-efficiency power distribution, National Research Foundation of Korea (Apr 2023 ~ Dec 2027)",
+      "Development of high performance graphene device IC technology, Ministry of Education, Science and Engineering (Sep 2010 ~ Aug 2015)",
+      "Development of composite hybrid device made of organic/inorganic nanomaterials, Ministry of Education, Science and Engineering (Aug 2009 ~ Jul 2014)",
+      "A Study on Graphene synthesis and its properties, Ministry of Education, Science and Engineering (Jun 2008 ~ May 2014)",
+      "Graphene based Nanomaterial, KAIST (Jan 2010 ~ Dec 2010)",
+      "Smart Graphene Sound Speaker, Samsung Electronics (Jan 2014 ~ Dec 2017)",
+      "Development of Hybrid (Organic/Inorganic) Gate Dielectric technology for graphene device, Samsung Advanced Institute of Technology (Sep 2010 ~ Aug 2011)"
+    ]
+  },
+  "groups": [
+    {
+      "title": "M.S. Students",
+      "members": [
+        {"name": "Jiyun Lee", "role": "M.S. Candidate", "since": "2025.02", "email": "lovving@seoultech.ac.kr", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/202601301533591181561a-8255-4002-b3bf-8007e53314fc.jpg"},
+        {"name": "Dong-Yoon Sung", "role": "M.S. Candidate", "since": "2025.02", "email": "dysung@seoultech.ac.kr", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/module/upload/image/selectImageDetail.do?usrimgId=5892"},
+        {"name": "Hoo Gwan Lee", "role": "M.S. Candidate", "note": "Co-advising with S. E. Kim", "since": "2025.02", "email": "leehoogwan@naver.com", "major": "Dept. of Semiconductor Engineering", "office": "Room 216", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/202608141655433b112f05-5233-47c6-a45b-c3110a7b1177.png"},
+        {"name": "Byeong Chan Go", "role": "M.S. Candidate", "note": "Co-advising with S. E. Kim", "since": "2025.09", "email": "qudcks3465@seoultech.ac.kr", "major": "Dept. of Semiconductor Engineering", "office": "Room 216", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20260814165554417cb1d9-c0bc-4cc7-80d3-8d1855057395.png"},
+        {"name": "Seo Yeon Choi", "role": "M.S. Candidate", "since": "2025.09", "email": "tjdus0642@seoultech.ac.kr", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20260130153448d08b972a-1bd7-4511-a047-7b3ad0c39f3c.jpg"},
+        {"name": "Seong Kyum Kim", "role": "M.S. Candidate", "note": "Co-advising with Chris Baek @ KIST", "since": "2026.03", "email": "seongkyum@kist.re.kr", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/202601301535552c5a1ea4-ae22-4e09-979f-22f5c4d694fb.png"},
+        {"name": "Il Hyeong Lee", "role": "M.S. Candidate", "since": "2026.09", "email": "dldlfgud0101@naver.com", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20260827125732f02f8b51-c3e1-46c3-9a92-74328fa052ed.jpg"}
+      ]
+    },
+    {
+      "title": "Undergraduate Research Interns",
+      "members": [
+        {"name": "Jeong Min Park", "role": "Research Intern", "note": "Co-advising with S. E. Kim", "since": "2026.03", "email": "jm010207@gmail.com", "major": "Electrical and Information Engineering", "office": "Room 216", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/2026083113104612fb840f-4d12-4a51-907e-14cbdfd04da2.png"},
+        {"name": "Seong Woo Lim", "role": "Research Intern", "note": "Co-advising with S. E. Kim", "since": "2026.03", "email": "gildong@seoultech.ac.kr", "major": "Electrical and Information Engineering", "office": "Room 216", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20260831131133f9e79fb3-fbfd-49a6-be7d-4a4d868f22e9.png"},
+        {"name": "Su A Go", "role": "Research Intern", "since": "2026.03", "email": "gsa0830@naver.com", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20260210163512639815f7-823f-4203-9da5-5bbdbe1ec620.jpg"},
+        {"name": "Min Ho Kim", "role": "Research Intern", "since": "2026.03", "email": "likemin612@gmail.com", "major": "Electronic Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20260210163520057bd30c-a477-471a-81d2-546662d4de3b.jpg"},
+        {"name": "Yeong Jae Son", "role": "Research Intern", "since": "2026.03", "email": "syj161161@naver.com", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/2026020317331633d9918e-0cc4-4a3b-b867-f4f004e0f438.jpg"},
+        {"name": "Ga Yeong Kim", "role": "Research Intern", "since": "2026.03", "email": "rkdud5724@naver.com", "major": "Electrical and Information Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/202602091005056a918bcf-c2b4-4d8b-96b8-21c907902c27.jpg"},
+        {"name": "Hae In Yun", "role": "Research Intern", "since": "2026.03", "email": "yunhaein43@gmail.com", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/2026031015112349024373-76b7-454d-8cb7-d00a762c6564.jpg"},
+        {"name": "Jae Hyeong Park", "role": "Research Intern", "since": "2026.08", "email": "carwogud@g.seoultech.ac.kr", "major": "Dept. of Semiconductor Engineering", "office": "Room 305", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/2026083113120357cf66d8-bba3-4376-9cb9-7da1c78a2a0d.jpg"}
+      ]
+    }
+  ],
+  "alumni": [
+    {"name": "Tae Yeong Hong", "degree": "M.S. (2025.02)", "major": "Dept. of Semiconductor Engineering", "now": "DISCO HI-TEC KOREA", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20250429195126b6484ab6-d682-4203-aae3-534b16067862.jpg"},
+    {"name": "Seung-Hwan O", "degree": "M.S. (2026.02)", "major": "Dept. of Semiconductor Engineering", "now": "TBD", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/202601301529100254b69d-0f75-460d-99b5-8be5e17f38ed.jpg"},
+    {"name": "Tae Min Sun", "degree": "B.S. (2026.02) · Research Intern (2024.09 ~ 2026.02)", "major": "Electrical and Information Engineering", "now": "Applied Materials", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20260130153254be6d0248-71ae-4c2b-8b04-279dea3320c1.png"},
+    {"name": "Hak Jun Ban", "degree": "B.S. (2025.02) · Research Intern (2023.09 ~ 2024.12)", "major": "Electrical and Information Engineering", "now": "SK hynix", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20250223123916c08ca7a0-b932-4d69-aa08-d69add058baa.jpg"},
+    {"name": "Seung Won Lee", "degree": "B.S. (2025.02) · Research Intern (2023.09 ~ 2024.12)", "major": "Electrical and IT Media Engineering", "now": "Samsung Electronics", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/20250223123904636fb941-af1e-4887-aac1-6d15f22de5fb.jpg"},
+    {"name": "Seok Heon Kong", "degree": "B.S. (2024.02) · Research Intern (2022.09 ~ 2023.12)", "major": "Electrical and Information Engineering", "now": "Samsung Electronics", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/202502231238442e6f6211-6a06-43fa-b16d-6989a00de75c.jpg"},
+    {"name": "June Hyeong Kim", "degree": "B.S. (2024.02) · Research Intern (2022.09 ~ 2023.12)", "major": "Electrical and Information Engineering", "now": "Samsung Electronics", "photo": "https://ndi.seoultech.ac.kr/upload/smartEditor2.8.2.1/multiupload/20000000329/2025022312385520ac1f3e-06f9-4072-a735-a5d7d554236f.jpg"},
+    {"name": "Yong No Yoon", "degree": "Research Intern (~ 2026.08)", "major": "", "now": "", "photo": ""},
+    {"name": "Ji Won Hwang", "degree": "Research Intern (~ 2026.08)", "major": "", "now": "", "photo": ""},
+    {"name": "Hui Won Kim", "degree": "Research Intern (2022.09 ~ 2023.02)", "major": "Electrical and IT Media Engineering", "now": "", "photo": "https://ndi.seoultech.ac.kr/module/upload/image/selectImageDetail.do?usrimgId=5890"}
+  ]
+}

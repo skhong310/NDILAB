@@ -1,0 +1,19 @@
+title: PKG & Interconnect
+title_full: Research on Advanced Packaging and Interconnect Structures
+image: https://ndi.seoultech.ac.kr/module/upload/image/selectImageDetail.do?usrimgId=5886
+summary: 고집적화에 따른 전력 효율과 열 관리 문제를 본딩·배선 계면에서 해결합니다. 저온 Cu–Cu·하이브리드 본딩, 금속–폴리머 직접 본딩, Ru 배선 공정을 모델링과 공정으로 검증합니다.
+keywords: 저온 Cu–Cu / Hybrid Bonding; Metal–Polymer 직접 본딩; Ru 배선 · 배선–비아 신뢰성
+why: 집적도가 높아질수록 발열에 따른 열화와 전력 손실이 커집니다. 패키징은 이제 여러 시스템을 하나로 통합하는 미세 공정입니다.
+focus: 전력·열 모델링 | 패키지 안의 전력·열 거동을 모델링과 시뮬레이션으로 분석해 병목 지점을 찾습니다.
+focus: 배선·본딩 계면 | 배선과 본딩 계면에서 전력 효율이 떨어지는 원인을 밝히고, 배선 구조와 본딩 공정을 최적화합니다.
+focus: 접합·방열 소재 | 접합 특성과 열전달 특성이 우수한 소재를 적용해 방열과 안정성을 높입니다.
+focus: 3D 패키징 구조 | 다층·3차원 패키징 구조로 2D 패키지보다 나은 전기적·열적 성능을 얻습니다.
+approach: 모델링·시뮬레이션 | 공정 개발 | 검증
+---
+Semiconductor packaging technology is increasingly recognized for its critical role in the integration of semiconductor systems. It goes beyond simply packing a completed chip; it involves integrating various semiconductor systems into a single, cohesive unit. This integration requires highly precise microscopic processes, moving away from traditional macroscopic methods. Our research lab is dedicated to advancing semiconductor packaging by focusing on improving power efficiency and thermal management, which are crucial aspects of modern semiconductor technology.
+
+The importance of packaging technology lies in its ability to achieve high integration density. As the integration density increases, the challenge of managing heat generation and potential thermal degradation becomes more pronounced. Effective thermal management is essential to maintain the performance and reliability of semiconductor devices. High temperatures can lead to faster degradation of materials and reduced lifespan of the components. Therefore, our research aims to develop advanced packaging solutions that mitigate these thermal issues.
+
+Power efficiency is another critical concern in semiconductor packaging. Efficient power management ensures that input signals are transmitted effectively to the operational stages of the system. This involves minimizing power loss and enhancing the overall energy efficiency of the device. To address these challenges, our lab conducts extensive research on identifying the factors that cause power efficiency degradation, particularly at the interconnect and bonding interfaces within semiconductor systems. Our research involves several key areas. First, we perform detailed modeling and simulation to understand the behavior of power and thermal dynamics in semiconductor packages. These models help us identify potential bottlenecks and areas for improvement. Based on our findings, we develop and validate new process technologies aimed at enhancing power efficiency and thermal performance. This includes optimizing the design of interconnect structures and bonding techniques to reduce power loss and improve heat dissipation. Additionally, we explore the use of advanced materials with superior bonding and thermal transfer properties. These materials are critical in improving the overall thermal performance and stability of semiconductor systems. By selecting and integrating materials that offer better thermal conductivity and lower thermal resistance, we can enhance the heat dissipation capabilities of the package, thereby maintaining optimal operating temperatures and ensuring the longevity and reliability of the semiconductor devices.
+
+Moreover, our research extends to developing innovative packaging architectures that support high integration density while effectively managing power and thermal issues. This includes multi-layered and three-dimensional packaging solutions that provide better electrical and thermal performance compared to traditional two-dimensional packages. These advanced architectures are designed to meet the demands of modern high-performance semiconductor applications, such as in computing, telecommunications, and consumer electronics.

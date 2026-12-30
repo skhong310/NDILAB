@@ -1,0 +1,10 @@
+# Awards — 한 줄에 하나, 최신이 위
+마이크로전자 및 패키징 학회지 우수논문상 (석사과정 이지윤, 성동윤), 2026
+IEEE ECTC 2026 Student Travel Grant (석사과정 이지윤), 2026
+2026 한국반도체학술대회 학부생 포스터 발표상 (윤용노, 선태민), 2026
+Value Maker Award, SeoulTech Research 900 Awards (홍슬기), Dec 2025
+학부생 포스터 발표상 (반학준, 이승원, 홍슬기), "Revealing Impact of Parasitic Capacitance and Introducing Concealed Architecture to Boost Electrical Performance in 2-D Channel Devices", 31st Korean Conference on Semiconductors, Gyeongju, Korea, Jan 24-26, 2024.
+우수박사학위 논문상, "고성능 그래핀 소자 집적회로 기술 개발", KAIST, 2016
+우수 포스터 논문상 (홍슬기, 봉재훈, 황완식, 조병진), "Vertical Graphene Field-Effect Transistor using Direct Growth Graphene Nanoribbon", The 2nd Korean Graphene Symposium, Buyeo, Korea, Mar 26-27, 2015.
+기업체(하이닉스) 논문상 (Seul Ki Hong, Ki Yeong Kim, Taek Yong Kim, Joung ho Kim, and Byung Jin Cho), "CVD를 이용한 그래핀의 전자기 차폐효과", 20th Korean Conference on Semiconductors, Hoengsung, Korea, Feb 4-6, 2013.
+제17회 휴먼테크 논문대상 동상 (홍슬기, 조병진), "그래핀 기반 유연저항 메모리"

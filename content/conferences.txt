@@ -1,0 +1,79 @@
+# Conference presentations — 한 줄에 발표 하나. 새 발표는 해당 연도 맨 위에 추가하세요.
+# 형식: 저자, "제목", 학회명, 장소, 날짜.   초청은 맨 앞에 (Invited)
+
+## 2026
+(Invited) Ji Yun Lee, Sunjae Kim, Dae-Woo Jeon, Wan Sik Hwang, and Seul Ki Hong, "Low Temperature Bonding for BEOL Compatible Heterogeneous Integration of Ga2O3 Photodetectors", The 9th Korea Gallium Oxide Technology Research Society Professional Academic Workshop, Busan, Korea, June 24-26, 2026.
+Dong Yun Sung, Ji Yun Lee, Seo Yeon Choi, and Seul Ki Hong, "pV3D3-Based Metal–Polymer Direct Bonding: Interfacial Adhesion and Electrical Characteristics with Plasma Activation", Summer Annual Conference of IEIE, Jeju, Korea, June 23-26, 2026.
+Ji Yun Lee, Dong Yun Sung, Seo Yeon Choi, Su A Go, Hyeon A Yoo, and Seul Ki Hong, "Effect of Plasma Treatment on the surface Properties of α-Ga2O3 for Low-Temperature Metal-Oxide Bonding", Summer Annual Conference of IEIE, Jeju, Korea, June 23-26, 2026.
+Seo Yeon Choi, Dong Yun Sung, Ji Yun Lee, Ga Yeong Kim, and Seul Ki Hong, "Analysis of Ruthenium Etching Characteristics and Profile under Gas Composition Variations in Inductively Coupled Plasma Etching", Summer Annual Conference of IEIE, Jeju, Korea, June 23-26, 2026.
+Su A Go, Ji Yun Lee, and Seul Ki Hong, "Analysis of Charge Transport and Photoresponse Characteristics in Ga₂O₃ Photodetectors with Oxide Interlayers", Summer Annual Conference of IEIE, Jeju, Korea, June 23-26, 2026.
+Hyeon Ah Yoo, Ji Yun Lee, and Seul Ki Hong, "Electrical Characterization-Based Model for inline monitoring of Cu Diffusion and Barrier Deformation in Semiconductor Interconnect", Summer Annual Conference of IEIE, Jeju, Korea, June 23-26, 2026.
+Yong No Yoon, Min Ho Kim, Young Jae Son, Dowon Park, and Seul Ki Hong, "A Reconfigurable Multi-Vt FinFET for Binary and Ternary Logic Switching", Summer Annual Conference of IEIE, Jeju, Korea, June 23-26, 2026.
+Ji Won Hwang, Dong-Yoon Sung, Yong No Yoon, and Seul Ki Hong, "Electrical Reliability and Interface Characteristics of ALD-based HfO2/Al2O3 Laminated Dielectric Structures", Summer Annual Conference of IEIE, Jeju, Korea, June 23-26, 2026.
+Dong-Yun Sung, Ji-Yun Lee, Seo-yeon Choi, and Seul Ki Hong, "Metal–Polymer Hybrid Bonding for Contamination Mitigation in Polymer-Based Semiconductor Packaging", The 2026 IEEE 76th Electronic Components and Technology Conference (ECTC), May 26-29, 2026.
+Ji-Yun Lee, Dong-Yun Sung, Seo-yeon Choi, and Seul Ki Hong, "Overcoming BEOL Thermal Constraints via Low-Temperature Cu-Cu and Cu-Oxide Bonding of α-Ga2O3 UV-C Photodetectors", The 2026 IEEE 76th Electronic Components and Technology Conference (ECTC), May 26-29, 2026.
+Ji-Yun Lee, Dong-Yun Sung, Seo-yeon Choi, and Seul Ki Hong, "Vacancy Assisted Metal-Oxide Redox Bonding for Low Temperature Integration", 33rd Korean Conference on Semiconductors, Korea, Jan 27-30, 2026.
+Seo-Yeon Choi, Dong-Yun Sung, Ji-Yun Lee, and Seul Ki Hong, "Formation and Electrical Characterization of Ruthenium Silicide under Thermal Budget for Low-Resistance Plug", 33rd Korean Conference on Semiconductors, Korea, Jan 27-30, 2026.
+Yong-No Yoon, Tae-Min Sun, and Seul Ki Hong, "Multi-threshold Voltage Operation of FinFETs Utilizing GIDL and Floating Gates", 33rd Korean Conference on Semiconductors, Korea, Jan 27-30, 2026.
+Tae-Min Sun, Yong-No Yoon, and Seul Ki Hong, "A Proposed Method for Multi-VT Transistor Design through Channel Region Segmentation", 33rd Korean Conference on Semiconductors, Korea, Jan 27-30, 2026.
+Dong-Yun Sung, Ji-Yun Lee, Seo-yeon Choi, and Seul Ki Hong, "Proposal and Reliability Evaluation of a pV3D3-Based Metal–Polymer Hybrid Bonding Structure", 33rd Korean Conference on Semiconductors, Korea, Jan 27-30, 2026.
+
+## 2025
+Dong-Yun Sung, Ji-Yun Lee, Seo-yeon Choi, and Seul Ki Hong, "Evaluation of Metal-Polymer Hybrid Bonding as an Alternative to Conventional Hybrid Bonding Interfaces", The 23rd International Symposium on Microelectronics and Packaging, Daegu, Korea, Nov 4-7, 2025.
+Seung-Hwan Oh, and Seul Ki Hong, "Effect of Dishing Depth and Process Parameters on Cu-to-Cu Bonding Recovery: A Simulation-to-Experiment Approach", The 23rd International Symposium on Microelectronics and Packaging, Daegu, Korea, Nov 4-7, 2025.
+Ji-Yun Lee, Dong-Yun Sung, Seo-yeon Choi, and Seul Ki Hong, "Bonding-Based Method to Prevent Contamination in Polymer Integration for Semiconductor Applications", The 23rd International Symposium on Microelectronics and Packaging, Daegu, Korea, Nov 4-7, 2025.
+Seo-Yeon Choi, Dong-Yun Sung, Ji-Yun Lee, and Seul Ki Hong, "Formation and Optimization of Ruthenium Silicide Thin Films under Thermal Budget for Reduced Contact Resistance", The 23rd International Symposium on Microelectronics and Packaging, Daegu, Korea, Nov 4-7, 2025.
+Dong-Yoon Sung, Ji Yun Lee, Seo Yeon Choi, and Seul Ki Hong, "Bonding Process Approach for Preventing Contamination During Integration of Polymer Materials in Semiconductor Systems", Summer Annual Conference of IEIE, Jeju, Korea, June 24-27, 2025.
+Ji Yun Lee, Dong-Yoon Sung, Seo Yeon Choi, and Seul Ki Hong, "Fabrication of GaO-Based Specific Wavelength Detectors Using Bonding Process for Overcoming the Thermal Budget Limit", Summer Annual Conference of IEIE, Jeju, Korea, June 24-27, 2025.
+Seung-Hwan Oh, and Seul Ki Hong, "Resistance Modeling and Layout Optimization of Interconnect–Via Structures Based on Current Flow Characteristics", Summer Annual Conference of IEIE, Jeju, Korea, June 24-27, 2025.
+Tae Min Sun, Seong Kyum Kim, Yong No Yoon, and Seul Ki Hong, "Design of Multi-Threshold Voltage Transistors via Channel Region Segmentation", Summer Annual Conference of IEIE, Jeju, Korea, June 24-27, 2025.
+Seong Kyum Kim, Tae Min Sun, Yong No Yoon, and Seul Ki Hong, "Analysis of Leakage Current Reduction in TiO₂-Based High-k Triple-Layer Gate Dielectrics", Summer Annual Conference of IEIE, Jeju, Korea, June 24-27, 2025.
+Yong No Yoon, Seung Hwan Oh, and Seul Ki Hong, "Effect of Alignment Errors on Interconnect Reliability in Semiconductor System", Summer Annual Conference of IEIE, Jeju, Korea, June 24-27, 2025.
+Seong Kyum Kim, Hak Jun Ban, Seung Won Lee, Tae Min Sun, and Seul Ki Hong, "Performance Improvement in Semiconductor Devices Using TiO2-Based High-k Triple-Layer Dielectric", 32nd Korean Conference on Semiconductors, Korea, Feb 12-14, 2025.
+Tae Yeong Hong, Dong-Yoon Sung, and Seul Ki Hong, "Improving Power Efficiency in Semiconductor Interconnects through Development and Methodology Proposal", 32nd Korean Conference on Semiconductors, Korea, Feb 12-14, 2025.
+
+## 2024
+TaeYeong Hong, Sarah Eunkyung Kim, and Seul Ki Hong, "Semiconductor Interconnect Signal Transmission Efficiency: Analysis and Proposed Enhancements", The 22nd International Symposium on Microelectronics and Packaging, Busan, Korea, Nov 5-8, 2024.
+Tae Yeong Hong, Seung-Hwan Oh, and Seul Ki Hong, "A Method for Interconnect Structure Modeling for Power Distribution Optimization", Summer Annual Conference of IEIE, Jeju, Korea, June 26-28, 2024.
+Hak Jun Ban, Seung Won Lee, and Seul Ki Hong, "Analysis of the Impact of EPI Structure Variations on the Performance of FinFET Devices", Summer Annual Conference of IEIE, Jeju, Korea, June 26-28, 2024.
+Gwang Hwi Jeong, Seong Kyum Kim, Chan Woo Hwang, and Seul Ki Hong, "Enhancing Contact Characteristics of Metal Junction Interfaces using 2D Materials", Summer Annual Conference of IEIE, Jeju, Korea, June 26-28, 2024.
+Tae Yeong Hong and Seul Ki Hong, "Proposal for Improved Electrical Efficiency through Thermal Modeling of Interconnect Structure", 2024 IEEE International Interconnect Technology Conference (IITC), San Jose, USA, Jun 3-6, 2024.
+Hak Jun Ban, Seung Won Lee, and Seul Ki Hong, "Revealing Impact of Parasitic Capacitance and Introducing Concealed Architecture to Boost Electrical Performance in 2-D Channel Devices", 31st Korean Conference on Semiconductors, Gyeongju, Korea, Jan 24-26, 2024.
+Tae Yeong Hong and Seul Ki Hong, "Analysis of Interconnect Structures for Thermal Reliability Improvement and Study of Improved Structures", 31st Korean Conference on Semiconductors, Gyeongju, Korea, Jan 24-26, 2024.
+
+## 2023
+TaeYeong Hong, and Seul Ki Hong, "Optimizing Current Transmission in High-Density Electronic Devices: Guidelines for Optimization Ratio of Metal Line and Via", The 21st International Symposium on Microelectronics and Packaging, Busan, Korea, Oct 25-27, 2023.
+Seul Ki Hong and Sarah Eunkyung Kim, "Development of Interconnect Architectures for Enhanced Power Efficiency and Reliability", The 21st International Symposium on Microelectronics and Packaging, Busan, Korea, Oct 25-27, 2023.
+TaeYeong Hong, HakJun Ban, and Seul Ki Hong, "Analysis of Performance Impact of Resistive Elements in Field-Effect Transistors utilizing 2-D Channel Materials", Summer Annual Conference of IEIE, Jeju, Korea, June 28-30, 2023.
+Seokheon Kong, June Hyeong Kim, and Seul Ki Hong, "Vertical Field-Effect Transistor using 2-D Channel Materials for Highly Integrated Semiconductor System", Summer Annual Conference of IEIE, Jeju, Korea, June 28-30, 2023.
+Seokheon Kong, June Hyeong Kim, Huiwon Kim, and Seul Ki Hong, "Phase-Shift Controller for Analog Circuit Application using 2-D material", 30th Korean Conference on Semiconductors, Hoengsung, Korea, Feb 13-15, 2023.
+
+## ~2016
+Seul Ki Hong, Joong Gun Oh, Choong Sun Kim, Wan Sik Hwang and Byung Jin Cho, "Three Dimensional Integration of Graphene and Silicon CMOS Hybrid Circuits", The 8th International Conference on Recent Progress in Graphene Research (RPGR) 2016, Seoul, Korea, September 25-29, 2016.
+Seul Ki Hong, Jae Hoon Bong, Wan Sik Hwang and Byung Jin Cho, "Vertical Graphene Field-Effect Transistor using Direct Growth Graphene Nanoribbon", The 2nd Korean Graphene Symposium, Buyeo, Korea, March 26-27, 2015.
+Seul Ki Hong, and Byung Jin Cho, "The Improvement Method for Metal-Graphene Contact Resistance using Direct Growth Graphene", The 6th International Conference on Recent Progress in Graphene Research (RPGR) 2014, Taipei, Taiwan, September 21-25, 2014.
+Seul Ki Hong, Seung Min Song, and Byung Jin Cho, "Improvement of metal-graphene contact resistance using direct growth of graphene", The 1st Korean Graphene Symposium, Buyeo, Korea, April 3-4, 2014.
+Seul Ki Hong, Jung Hoon Mun, Woo Cheol Shin and Byung Jin Cho, "Graphene towards electronic device and systems", Nano Korea 2013, Graphene symposium 2013, Seoul, Korea, July 2013.
+Seul Ki Hong, Seung Min Song, and Byung Jin Cho, "Reduction of metal-graphene contact resistance by direct growth graphene over metal", Graphene 2013, Bilbao, Spain, April 23-26, 2013.
+Seul Ki Hong, Ki Yeong Kim, Taek Yong Kim, Joung ho Kim, and Byung Jin Cho, "CVD를 이용한 그래핀의 전자기 차폐효과", 20th Korean Conference on Semiconductors, Hoengsung, Korea, Feb 4-6, 2013.
+Seul Ki Hong, and Byung Jin Cho, "Chemical Analysis and Thermal Curing Effects of CVD graphene during transfer process", Graphene 2012, Brussels, Belgium, April 10-13, 2012.
+Seul Ki Hong and Byung Jin Cho, "Non-Volatile Memory Device Using Graphene Oxide", 2011 IEEE International NanoElectronics Conference, p. 49, Taiwan, June 21-24, 2011.
+Seul Ki Hong, Byung Jin Cho, "Low Cost and Flexible Non-Volatile Memory Using Oxidized Graphene and Analysis of Its Switching Mechanism", Nature conference - Graphene: The Road to Applications, Boston, USA, May 11-13, 2011.
+Seul Ki Hong, Seung Min Song, Byung Jin Cho, "Chemical and Electrical Analysis of CVD Grown Graphene During Layer Transfer Process From Metal to Dielectric Substrate", Nature conference - Graphene: The Road to Applications, Boston, USA, May 11-13, 2011.
+Seul Ki Hong, and Byung Jin Cho, "Flexible RRAM based on Graphene Oxide", 18th Korean Conference on Semiconductors, Jeju, Korea, Feb 2011.
+SK Hong, SY Choi, and BJ Cho, "Graphene oxide based flexible ReRAM and its switching mechanism", Dasan Conference - Graphene Science and Technology, p. 80-81, KOSFT, Jeju, Korea, Nov 2010.
+Seul Ki Hong, Ji Eun Kim, Sang Ouk Kim, and Byung Jin Cho, "Non-Volatile Memory Using Graphene Oxide for Flexible Electronics", 10th International Conference on Nanotechnology (IEEE NANO 2010), Seoul, Korea, August 17-20, 2010.
+Seul Ki Hong, and Byung Jin Cho, "Non-volatile Flexible ReRAM based on graphene oxide", IEEK Summer Conference 2010, The Institute of Electronics Engineers of Korea, Jeju, Korea, June 16-18, 2010.
+Sang-Bum Kang, Sung-Ho Hahm, Chang-Ju Lee, Yi-Sak Koo, Chul-Ho Won, Seul Ki Hong, Byung Jin Cho, and Jung-Hee Lee, "Double-Wavelength Sensitive AlGaN/GaN MISIM UV Sensor Using Multi-Layer Graphene As Schottky Electrodes", The 14th International Conference on QiR (Quality in Research) 2015, Lombok, Indonesia, August 10-13, 2015.
+Choong Sun Kim, Seul Ki Hong, Jung-Min Lee, Dong-Soo Kang, Yang-Hann Kim, Jung-Woo Choi and Byung Jin Cho, "Graphene with a Screen Printed Mesh Substrate as a Thermoacoustic Loudspeaker", Graphene Week 2015, Manchester, England, June 22-26, 2015.
+Choong Sun Kim, Seul Ki Hong, Jung-Min Lee, Dong-Soo Kang, Yang-Hann Kim, Jung-Woo Choi and Byung Jin Cho, "Graphene Thermoacoustic Loudspeaker with a Screen Printed Polymer Mesh Substrate", The 2nd Korean Graphene Symposium, Buyeo, Korea, March 26-27, 2015.
+Byung Jin Cho, Jeong Hun Mun, Seul Ki Hong, Seung Min Song, Joong Gun Oh, Jae Hoon Bong, and Seong Jun Yoon, "Process Integration for Graphene-Based RF Transistors", AsiaNano 2014, Jeju, Korea, October 2014.
+Joong Gun Oh, Seul Ki Hong, Choong-Ki Kim, Jae Hoon Bong, Jongwoo Shin, Sung-Yool Choi, and Byung Jin Cho, "High Performance Graphene Transistors on Aluminum Nitride Substrates with High Surface Phonon Energy", The 6th International Conference on Recent Progress in Graphene Research (RPGR) 2014, Taipei, Taiwan, September 21-25, 2014.
+Byung Jin Cho, Jeong Hun Mun, Seul Ki Hong, Seung Min Song, Joong Gun Oh, Jae Hoon Bong, and Seong Jun Yoon, "Process Integration for Graphene-based RF FET", The 6th International Conference on Recent Progress in Graphene Research (RPGR) 2014, Taipei, Taiwan, September 21-25, 2014.
+Hao Lu, Wan Sik Hwang, Byung Jin Cho, Seul Ki Hong, Alan Seabaugh and Susan Fullerton-Shirey, "Field-Controlled Ion Doping of Graphene", 225th ECS Meeting (Carbon Nanostructures and Devices), Orlando, FL, USA, May 11-16, 2014.
+Joong Gun Oh, Seul Ki Hong, Choong-Ki Kim, Jae Hoon Bong, Jongwoo Shin, Sung-Yool Choi and Byung Jin Cho, "Highly Electrical Performance of Graphene Field Effect Transistors by Aluminum Nitride Substrates with High Surface Phonon Energy", The 1st Korean Graphene Symposium, Buyeo, Korea, April 3-4, 2014.
+Chang Ju Lee, Hyeon Gu Cha, Seul Ki Hong, Seung Hyun Doh, Yi Sak Koo, Byung Jin Cho, and Sung Ho Hahm, "GaN MSM UV Sensor Using Multi-layer Graphene Schottky Electrodes", 2013 2nd International Symposium on Quantum, Nano and Micro Technologies (ISQNM 2013), Singapore, December 1-2, 2013.
+Byung Jin Cho, Seul Ki Hong, and Seung Min Song, "Graphene for RF and 3D IC Applications", 13th RF Integrated Circuit Technology Workshop, Jeju, Korea, September 26-28, 2013.
+Hao Lu, Erich Kinder, Josh Vahala, Wan Sik Hwang, Cheng Gong, Kyeongjae Cho, Seul Ki Hong, Byung Jin Cho, Susan Fullerton-Shirey, and Alan Seabaugh, "Low-Voltage Nonvolatile Graphene Memory Based on Ion Transport", 9th International Nanotechnology Conference on Communication and Cooperation Berlin (INC9), May 14-17, 2013.
+BJ Cho, SK Hong, and JH Mun, "Application of graphene toward digital electronic device and system", Graphene 2013, Bilbao, Spain, April 23-26, 2013.
+Ki yeong Kim, Kyoung choul Koo, Seul Ki Hong, Jong hoon Kim, Byung jin Cho, and Joung ho Kim, "Graphene-based EMI Shielding for Vertical Noise Coupling Reduction in 3D Mixed-Signal System", IEEE Electrical Performance of Electronic Packaging and Systems (EPEPS 2012), Tempe, Arizona, USA, October 21-24, 2012.

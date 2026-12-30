@@ -1,0 +1,79 @@
+# Journal papers — 한 줄에 논문 하나. 새 논문은 해당 연도 맨 위에 추가하세요.
+# 형식: 저자, "제목", 학술지, 권(호), 페이지, 연월   (상태 표시는 끝에 (Accept) / (Submitted))
+# 번호는 자동으로 매겨집니다. 줄 맨 앞에 "* "를 붙이면 홈 화면 "최근 대표 논문"에 표시됩니다(4편 권장).
+
+## 2026
+"Gas-dependent plasma modification of α-Ga2O3 and its influence on surface integrity and metal/oxide interfacial behavior" (Submitted)
+"A Vertically Integrated FinFET with MONOS-Controlled Threshold for Binary/Ternary Logic Reconfigurability" (Submitted)
+"Influence of Ar, N₂, and O₂ Plasma Treatments on Electroless Plated Au Passivation for Low-Temperature Cu-Cu Bonding" (Submitted)
+D. Y. Sung, J. Y. Lee, S. Y. Choi, H. J. Kim, M. J. Kim, J. K. Park, S. E. Kim, and S. K. Hong, "Plasma-Activated Metal–Polymer Direct Bonding for Process Decoupled Integration of Functional Polymer Dielectrics", ACS Applied Electronic Materials (Accept)
+D. Y. Sung, J. Y. Lee, S. Y. Choi, H. J. Kim, S. J. Kim, M. J. Kim, S. E. Kim, J. K. Park, and S. K. Hong, "Comparative Effects of O2 Plasma and Thermal Annealing on the Physicochemical and Electrical Characteristics of iCVD pV3D3 Dielectric Films", Polymers, 18(21), 2700, Oct 2026. doi:10.3390/polym18212700
+S. Y. Choi, S. E. Ahn, S. H. Chris Baek, J. K. Park, S. E. Kim, and S. K. Hong, "Plasma Chemistry Dependent Surface and Electrical Characteristics of ICP RIE Etched Ru Thin Films for Interconnect Applications", IEEE Transactions on Components, Packaging and Manufacturing Technology, Early Access, 2026. doi:10.1109/TCPMT.2026.3744661
+S. A. Go, J. Y. Lee, S. J. Kim, D-W. Jeon, W. S. Hwang, and S. K. Hong, "Thickness Dependent HfO₂ Interlayer Effects on Charge Transport and UV Photoresponse in α-Ga₂O₃ Photodetectors", Electronics, 15(21), 4953, Oct 2026. doi:10.3390/electronics15214953
+* J. W. Hwang, D. Y. Sung, and S. K. Hong, "Electrical Response and Ramped-Breakdown Behavior of ALD HfO₂/Al₂O₃ Laminated Dielectrics for Scaled Semiconductor Memory Applications", Electronics, 15(19), 4530, Oct 2026. doi:10.3390/electronics15194530
+H. A. Yoo, J. Y. Lee, and S. K. Hong, "Capacitance-Based Electrical TEG for Monitoring Ti Barrier/Oxide Interfacial Degradation During Sub-500 °C Thermal Processing", Journal of Semiconductor Technology and Science (Accept)
+D. Y. Sung, J. Y. Lee, and S. K. Hong, "Process Condition Analysis for Metal–pV3D3 Direct Bonding Using Gaussian Process Regression", Journal of the Microelectronics and Packaging Society, 33(3), 2026.
+J. Y. Lee, D. Y. Sung, and S. K. Hong, "Hierarchical Screening of Metal Electrodes and Ti/Cu/Ti Interface Analysis for Low-Temperature Heterogeneous Bonding of α-Ga₂O₃", Journal of the Microelectronics and Packaging Society, 33(3), 2026.
+H. K. Kim, S. Y. Choi, and S. K. Hong, "Analysis of Trench Profile Variation through Top Corner Rounding for Enhanced Metal Fill Reliability", Journal of the Microelectronics and Packaging Society, 33(3), 2026.
+S. Y. Kim, and S. K. Hong, "Plug-Scaling Margin Analysis for FETs Using Area-Decoupled Silicide Contacts", Journal of the Microelectronics and Packaging Society, 33(3), 2026.
+H. A. Yoo, J. Y. Lee, and S. K. Hong, "Electrical TEG-Based Monitoring of Metal Diffusion and Reaction-Interlayer Formation in Oxide Dielectrics Using Physics-Informed XGBoost Modeling", Electronics, 15(16), 3551, Aug 2026. doi:10.3390/electronics15163551
+H. G. Lee, J. M. Park, S. E. Kim, and S. K. Hong, "Impact of Ar/CH4 Plasma Surface Modification on the Electrical Reliability and Mechanical Integrity of Cu Direct Bonding", IEEE Access, 14, 136889-136896, 2026. doi:10.1109/ACCESS.2026.3727984
+M. S. Jeong, M. K. Shin, J. W. Kim, H. Y. Jun, M. G. Choi, S. K. Hong, and J. K. Park, "Grain Boundary Engineering of Pt Passivation Layers for Enhanced Low-Temperature Copper Bonding", IEEE Transactions on Components, Packaging and Manufacturing Technology, 16(11), 2681-2688, Nov 2026. doi:10.1109/TCPMT.2026.3728185
+S. A. Go, J. Y. Lee, and S. K. Hong, "Injection-Barrier Engineering and UV-Response Analysis of Ga2O3 Photodetectors with Oxide Interlayer", Journal of the Microelectronics and Packaging Society, 33(2), 2026.
+H. A. Yoo, J. Y. Lee, and S. K. Hong, "Quantitative Modeling Analysis of Electrical TEG Responses Induced by Metal Diffusion into Oxide Dielectrics during Thermal Annealing", Journal of the Microelectronics and Packaging Society, 33(2), 2026.
+S. Y. Kim, H. K. Kim, H. S. Song, S. H. Lee, and S. K. Hong, "Predictive Modeling of Ti-Silicide Growth Kinetics and Contact Resistance via Temperature-Segmented Arrhenius Analysis", Journal of the Microelectronics and Packaging Society, 33(1), 2026.
+* S. H. Oh, J. K. Park, S. E. Kim, and S. K. Hong, "Analysis of Recovery Characteristics and Parameter Dependence under Dishing in Cu/SiO2 Interconnect Bonding Structures", IEEE Transactions on Components, Packaging and Manufacturing Technology, 16(7), 1682-1688, Jul 2026. doi:10.1109/TCPMT.2026.3701074
+* J. Y. Lee, D. Y. Sung, S. J. Kim, J. K. Park, S. E. Kim, D-W. Jeon, W. S. Hwang, and S. K. Hong, "Overcoming BEOL Thermal Constraints in Heterogeneous Integration of α-Ga2O3 UV-C Photodetectors Using Low-Temperature Thermal Compression Bonding", IEEE Transactions on Components, Packaging and Manufacturing Technology, 16(6), 1415-1422, Jun 2026. doi:10.1109/TCPMT.2026.3694182
+D. Y. Sung, J. Y. Lee, H-J. Kim, S. E. Ahn, M. J. Kim, S-H. Baek, J. K. Park, S. E. Kim, and S. K. Hong, "Bonding-Based Method to Prevent Contamination in Polymer Integration for Semiconductor Applications", IEEE Transactions on Components, Packaging and Manufacturing Technology, 16(5), 1180-1184, May 2026. doi:10.1109/TCPMT.2026.3681943
+S. K. Kim, and S. K. Hong, "Demonstration of Performance Enhancement in Semiconductor Devices Utilizing TiO2-Based High-k Triple-Layer Dielectric", Journal of Semiconductor Technology and Science, 26(1), 24-28, Feb 2026. doi:10.5573/JSTS.2026.26.1.24
+
+## 2025
+K. M. Shin, S. K. Hong, and J. K. Park, "Improving Contact Resistivity Extraction by Optimizing Current Distribution in Cu-Cu Bonding", IEEE Transactions on Components, Packaging and Manufacturing Technology, 15(12), 2730-2738, Dec 2025. doi:10.1109/TCPMT.2025.3629081
+T. M. Sun, S. H. Oh, and S. K. Hong, "Analysis of Semiconductor Device Parameters Using Data-Driven Interpretive Approach", Journal of the Microelectronics and Packaging Society, 32(3), 2025.
+S. H. Oh, and S. K. Hong, "Layout Simplification and Density Improvement of Interconnect-Via Structures Based on Current Density Distribution Analysis", Journal of the Microelectronics and Packaging Society, 32(3), 2025.
+H. S. Yun, S. K. Hong, S. J. Baik, J. D. Lee, and J. K. Park, "CatBoost-Based Z-Interference Modeling for Accurate Prediction of Threshold Voltage Distribution in Scaled 3-D NAND Flash", IEEE Transactions on Electron Devices, 72(9), 4851-4855, Sep 2025. doi:10.1109/TED.2025.3589196
+J. H. Kim, N. K. Hwang, S. K. Hong, M. J. Kim, and J. K. Park, "Advanced Polymer Dry Etching Processes for Enhanced Cu/Polymer Hybrid Bonding", IEEE Transactions on Components, Packaging and Manufacturing Technology, 15(8), 1795-1802, Aug 2025. doi:10.1109/TCPMT.2025.3584053
+T. M. Sun, T. Y. Hong, and S. K. Hong, "Unveiling Parasitic Capacitance Effects and Introducing Buried Structure for Enhanced RF Performance in 2D Channel Devices", Transactions on Electrical and Electronic Materials, 26(5), 774-778, Oct 2025. doi:10.1007/s42341-025-00654-4
+S. H. Oh, and S. K. Hong, "Analysis of the Effects of Bonding Misalignment on Current Density and Resistance Variation in Semiconductor Packaging Processes", Journal of Semiconductor Technology and Science, 25(3), 311-317, Jun 2025. doi:10.5573/JSTS.2025.25.3.311
+S. H. Oh, T. Y. Hong, S. E. Kim, J. K. Park, and S. K. Hong, "Layout Design Strategies for Scaling Down Semiconductor Systems Based on Current Flow Analysis in Interconnect", Applied Sciences, 15(7), 3944, Apr 2025. doi:10.3390/app15073944
+Y. Kim, J. J. Jeong, S. K. Hong, B. J. Cho, and J. K. Park, "Improving Cell Current in 3D NAND Flash Memory with Fixed Oxide Charge", Solid-State Electronics, 225, 109072, Apr 2025. doi:10.1016/j.sse.2025.109072
+
+## 2024
+T. Y. Hong, J. K. Park, and S. K. Hong, "Reducing Interface Resistance in Semiconductor System through the Integration of Graphene", Electronics, 13(21), 4305, Nov 2024. doi:10.3390/electronics13214305
+T. Y. Hong, S. E. Kim, J. K. Park, and S. K. Hong, "Analysis of Signal Transmission Efficiency in Semiconductor Interconnect and Proposal of Enhanced Structures", Micromachines, 15(10), 1207, Sep 2024. doi:10.3390/mi15101207
+K. M. Noh, S. K. Hong, S. Makonin and Y. K. Lee, "Enhancing Object Detection in Dense Images: Adjustable Non-Maximum Suppression for Single-Class Detection", IEEE Access, 12, 130253-130263, Sep 2024. doi:10.1109/ACCESS.2024.3459629
+* S. W. Lee, H. J. Ban, J. K. Park, D. J. Ji and S. K. Hong, "Analyzing the Influence of Source/Drain Growth Height and Lateral Growth Depth in FinFETs through XGBoost and SHAP", IEEE Electron Device Letters, 45(10), 1714-1716, Oct 2024. doi:10.1109/LED.2024.3449243
+H. J. Ban, S. W. Lee, and S. K. Hong, "Study of the Operational Characteristics of Photodetectors Using Gallium Oxide", Journal of the Microelectronics and Packaging Society, 31(3), 2024.
+S. H. Oh, and S. K. Hong, "Analysis of the Impact of Alignment Errors on Electrical Signal Transmission Efficiency in Interconnect and Bonding Structures", Journal of the Microelectronics and Packaging Society, 31(3), 2024.
+H. J. Ban, S. W. Lee, W-S. Hwang, and S. K. Hong, "Research on Sensor Functionality of Next-Generation Intelligent Semiconductor Devices Using Ga2O3-Based UV-C Detector Under Commercial Conditions", Journal of Semiconductor Technology and Science, 24(4), 373-378, Aug 2024. doi:10.5573/JSTS.2024.24.4.373
+Y. J. Choi, S. K. Hong, and J. K. Park, "Innovative Programming Approaches to Address Z-Interference in High-Density 3D NAND Flash Memory", Electronics, 13(16), 3123, Aug 2024. doi:10.3390/electronics13163123
+H. Y. Bae, S. K. Hong, and J. K. Park, "Systematic Analysis of Spacer and Gate Length Scaling on Memory Characteristics in 3D NAND Flash Memory", Applied Sciences, 14(15), 6689, Jul 2024. doi:10.3390/app14156689
+S. W. Park, S. K. Hong, S. E. Kim, and J. K. Park, "First Demonstration of Enhanced Cu-Cu Bonding at Low Temperature With Ruthenium Passivation Layer", IEEE Access, 12, 82396-82401, Jun 2024. doi:10.1109/ACCESS.2024.3409622
+J. K. Park, and S. K. Hong, "A Self-Aligned Process for Simultaneous Fabrication of Short Channel and Spacer in Semiconductor Devices", Journal of Semiconductor Technology and Science, 24(3), 179-183, Jun 2024. doi:10.5573/JSTS.2024.24.3.179
+S. K. Hong, and Y. K. Lee, "Optimizing Detection: Compact MobileNet Models for Precise Hall Sensor Fault Identification in BLDC Motor Drives", IEEE Access, 12, 77475-77485, May 2024. doi:10.1109/ACCESS.2024.3407766
+J. Kim, N. K. Hwang, S. K. Hong, M. J. Kim and J. K. Park, "Facilitating 3D Multichip Integration through Low-Temperature Polymer-to-Polymer Bonding", ACS Applied Electronic Materials, 6(5), 3915-3924, May 2024. doi:10.1021/acsaelm.4c00577
+J. K. Park, and S. K. Hong, "Phase-Shift Controller for Analog Device Application using 2-D Material", Carbon Letters, 34(6), 1667-1672, Jul 2024. doi:10.1007/s42823-024-00704-6
+J. K. Park, and S. K. Hong, "A New 3-Dimensional Graphene Vertical Transistor with Channel Length Determination Using Dielectric Thickness", Electronics, 13(7), 1356, Apr 2024. doi:10.3390/electronics13071356
+M. S. Jeong, S. W. Park, Y. J. Kim, J. Kim, S. K. Hong, S. E. Kim, and J. K. Park, "Unraveling diffusion behavior in Cu-to-Cu direct bonding with metal passivation layers", Scientific Reports, 14, 6665, Mar 2024. doi:10.1038/s41598-024-57379-2
+Y. Kim, S. K. Hong, and J. K. Park, "Optimizing Confined Nitride Trap Layers for Improved Z-Interference in 3D NAND Flash Memory", Electronics, 13(6), 1020, Mar 2024. doi:10.3390/electronics13061020
+
+## 2023
+T. Y. Hong, S. E. Kim, J. K. Park, and S. K. Hong, "Guidelines for Area Ratio between Metal Lines and Vias to Improve the Reliability of Interconnect Systems in High-Density Electronic Devices", Electronics, 12(21), 4403, Oct 2023. doi:10.3390/electronics12214403
+S. H. Kong, J. H. Kim, and S. K. Hong, "Multi-Level FeRAM Utilizing Stacked Ferroelectric Structure", Journal of the Microelectronics and Packaging Society, 30(3), 2023.
+T. Y. Hong, and S. K. Hong, "Performance Impact Analysis of Resistance Elements in Field-Effect Transistors Utilizing 2D Channel Materials", Journal of the Microelectronics and Packaging Society, 30(3), 2023.
+F. Fan, S. K. Hong, and Y. K. Lee, "Validity Improvement in MolGAN-Based Molecular Generation", IEEE Access, 11, 58359-58366, 2023. doi:10.1109/ACCESS.2023.3282248
+
+## ~2017
+S. K. Hong, J. G. Oh, W. S. Hwang, and B. J. Cho, "Enhanced performance in graphene RF transistors via advanced process integration", Semiconductor Science and Technology, 32, 045009, Feb 2017.
+S. K. Hong, J. H. Bong, B. J. Cho, and W. S. Hwang, "Vertically Formed Graphene Stripe for Three-Dimensional Field Effect Transistor Applications", Small, 13(3), 1602373, Jan 2017.
+S. K. Hong, C. S. Kim, W. S. Hwang, and B. J. Cho, "Hybrid Integration of Graphene Analog and Silicon Complementary Metal-Oxide-Semiconductor Digital Circuits", ACS Nano, 10(7), 7142-7146, Jul 2016.
+C. S. Kim, S. K. Hong, J-M. Lee, D-S. Kang, Y-H. Kim, J-W. Choi, and B. J. Cho, "Free-Standing Graphene Thermophone on a Polymer-Mesh Substrate", Small, 12(2), 185-189, Jan 2016.
+S. K. Hong, S. C. Jeon, W. S. Hwang, and B. J. Cho, "Resistance analysis and device design guideline for graphene RF transistors", 2D Materials, 2(3), 034011, Jul 2015.
+Chang-Ju Lee, Sang-Bum Kang, Hyeon-Gu Cha, Chul-Ho Won, Seul Ki Hong, Byung Jin Cho, Hongsik Park, Jung-Hee Lee, and Sung-Ho Hahm, "GaN metal-semiconductor-metal UV sensor with multi-layer graphene as Schottky electrodes", Jpn. J. Appl. Phys., 54, 06FF08, May 2015.
+J. S. Lee, J. W. Baek, G. H. Ryu, M. J. Lee, S. Oh, S. K. Hong, B-H. Kim, S-H. Lee, B. J. Cho, Z. Lee, and S. W. Jeon, "High-Angle Tilt Boundary Graphene Domain Recrystallized from Mobile Hot-Wire assisted Chemical Vapor Deposition System", Nano Letters, 14(8), 4352-4359, 2014.
+J. G. Oh, S. K. Hong, C-K. Kim, J. H. Bong, J. Shin, S-Y. Choi, and B. J. Cho, "High Performance Graphene Field Effect Transistors on an Aluminum Nitride Substrate with High Surface Phonon Energy", Appl. Phys. Lett., 104, 193112, 2014.
+S. K. Hong, S. M. Song, O. J. Sul, and B. J. Cho, "Reduction of Metal-Graphene Contact Resistance by Direct Growth of Graphene over Metal", Carbon Letters, 14(3), 171-174, 2013.
+S. K. Hong, K. Y. Kim, T. Y. Kim, J. H. Kim, S. W. Park, J. H. Kim, and B. J. Cho, "Electro-Magnetic Interference (EMI) Shielding Effectiveness of Monolayer Graphene", Nanotechnology, 23(45), 455704, Nov 2012.
+S. K. Hong, S. M. Song, O. J. Sul, and B. J. Cho, "Carboxylic Group as the Origin of Electrical Performance Degradation during the Transfer Process of CVD Growth Graphene", J. Electrochem. Soc., 159(4), K107-K109, 2012.
+S. K. Hong, J. E. Kim, S. O. Kim, and B. J. Cho, "Analysis on Switching Mechanism of Graphene Oxide Resistive Memory Device", J. Appl. Phys., 110(4), 044506, Aug 2011.
+S. K. Hong, J. E. Kim, S. O. Kim, S. Y. Choi, and B. J. Cho, "Flexible Resistive Switching Memory Device Based on Graphene Oxide", IEEE Electron Device Letters, 31(9), 1005-1007, Sep 2010.
