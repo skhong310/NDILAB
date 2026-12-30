@@ -1,14 +1,14 @@
 # NDI Lab 웹사이트
 
-공개 주소: https://skhong310.github.io/ndilab/
+공개 주소: https://skhong310.github.io/NDILAB/
 
 `content/` 폴더의 파일을 고쳐 저장(Commit)하면 사이트가 자동으로 다시 만들어져 공개됩니다. 보통 몇 분 안에 반영됩니다.
 
 ## 웹에서 고치는 방법
-1. [content 폴더](https://github.com/skhong310/ndilab/tree/main/content)에서 고칠 파일을 엽니다.
+1. [content 폴더](https://github.com/skhong310/NDILAB/tree/main/content)에서 고칠 파일을 엽니다.
 2. 오른쪽 위 연필 아이콘을 누르고 내용을 고칩니다.
 3. **Commit changes**를 누르고 main에 바로 저장합니다.
-4. [Actions](https://github.com/skhong310/ndilab/actions)에서 초록색 체크가 뜨면 반영된 것입니다. 빨간색 X가 뜨면 형식 오류이며, 공개된 사이트는 이전 상태로 유지됩니다.
+4. [Actions](https://github.com/skhong310/NDILAB/actions)에서 초록색 체크가 뜨면 반영된 것입니다. 빨간색 X가 뜨면 형식 오류이며, 공개된 사이트는 이전 상태로 유지됩니다.
 
 새 파일이나 사진은 해당 폴더에서 **Add file**로 올립니다. 이 저장소는 공개이므로 올린 파일과 수정 이력은 누구나 볼 수 있습니다.
 
