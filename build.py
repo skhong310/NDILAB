@@ -489,7 +489,7 @@ def build():
     al = ""
     for a in people["alumni"]:
         now = f'<span class="now">{e(a["now"])}</span>' if a["now"] else ""
-        al += (f'<tr><td><b>{e(a["name"])}</b></td><td>{e(a["degree"])}</td>'
+        al += (f'<tr><td><div class="an"><span class="aph">{photo(a.get("photo"), a["name"])}</span><b>{e(a["name"])}</b></div></td><td>{e(a["degree"])}</td>'
                f'<td class="hs">{e(a["major"])}</td><td>{now}</td></tr>')
     body = head("People", "People", f"교수 1명, 현재 구성원 {n_members}명, 졸업생 {len(people['alumni'])}명") + f"""
 <section class="sec"><div class="in">
