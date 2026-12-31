@@ -56,9 +56,7 @@ META_START = re.compile(r"(\d|vol|no\.|pp|p\.|Art|Early|(Jan|Feb|Mar|Apr|May|Jun
 
 
 def parse_citation(line, journal=False):
-    selected = line.startswith("* ")
-    if selected:
-        line = line[2:].strip()
+    line = line.removeprefix("* ")  # 예전 대표 논문 표시는 무시
     status = ""
     m = re.search(r"\((Accept|Accepted|Submitted|In press)\)\s*\.?$", line, re.I)
     if m:
@@ -76,7 +74,7 @@ def parse_citation(line, journal=False):
         line = line[len("(Invited)"):].strip()
     q = QUOTE.search(line)
     if not q:
-        return dict(authors="", title=line, venue="", meta="", status=status, invited=invited, selected=selected, doi=doi)
+        return dict(authors="", title=line, venue="", meta="", status=status, invited=invited, doi=doi)
     authors = line[: q.start()].strip().rstrip(",").strip()
     rest = line[q.end():].strip().lstrip(",").strip().rstrip(".")
     if journal:
@@ -87,7 +85,7 @@ def parse_citation(line, journal=False):
     else:
         venue, _, meta = rest.partition(",")
     return dict(authors=authors, title=q.group(1).strip().rstrip(","), venue=venue.strip(),
-                meta=meta.strip(), status=status, invited=invited, selected=selected, doi=doi)
+                meta=meta.strip(), status=status, invited=invited, doi=doi)
 
 
 def load_pubs(name):
@@ -103,6 +101,24 @@ def load_pubs(name):
             n -= 1
             out.append(p)
     return out
+
+
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+HOME_PAPERS = 6
+
+
+def recent_sci(papers):
+    """SCIE 학술지(sci-journals.txt)에 권·호까지 정해져 게재된 논문을 최신순으로. 같은 달은 papers.txt 순서."""
+    sci = {j.casefold() for j in read_lines("sci-journals.txt")}
+
+    def when(p):
+        year = re.search(r"\b(?:19|20)\d\d$", p["meta"])
+        month = re.search(rf"\b({'|'.join(MONTHS)})[a-z]*\.? \d{{4}}$", p["meta"])
+        return (int(year.group()) if year else 0, MONTHS.index(month.group(1)) + 1 if month else 0)
+
+    done = [p for p in papers if not p["status"] and "early access" not in p["meta"].lower()
+            and p["venue"].casefold() in sci]
+    return sorted(done, key=when, reverse=True)[:HOME_PAPERS]
 
 
 def load_research():
@@ -372,7 +388,7 @@ def build():
                    f'<p class="ld">{e(r["summary"])}</p>'
                    f'<ul class="kw">{"".join(f"<li>{e(k)}</li>" for k in r["keywords"])}</ul>'
                    f'<a class="go" href="research.html#{r["id"]}" aria-label="{e(r["title"])} 자세히">→</a></article>')
-    sel = [p for p in papers if p["selected"]][:6]
+    sel = recent_sci(papers)
     sel_html = "".join(
         f'<article class="hl"><p class="ve">{e(p["venue"])}</p><h3>{e(p["title"])}</h3>'
         f'<p class="au">{e(p["authors"])}</p><p class="me">{e(p["meta"])}'
@@ -409,9 +425,9 @@ def build():
 </div></section>
 
 <section class="sec dark"><div class="in">
-<div class="sh row"><div><p class="kick">Selected publications</p><h2>최근 대표 논문</h2></div>
+<div class="sh row"><div><p class="kick">Recent publications</p><h2>최근 SCI(E) 논문</h2></div>
 <div class="arrows"><button type="button" class="pv" aria-label="이전">←</button><button type="button" class="nx" aria-label="다음">→</button></div></div>
-<div class="rail" tabindex="0" aria-label="대표 논문 목록">{sel_html}</div>
+<div class="rail" tabindex="0" aria-label="최근 SCI(E) 논문 목록">{sel_html}</div>
 </div></section>
 
 <section class="sec" id="news"><div class="in nw">
