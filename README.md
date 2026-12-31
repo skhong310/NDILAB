@@ -15,7 +15,7 @@
 ## 자주 하는 일
 - 논문 추가: `content/papers.txt`에서 해당 연도(`## 2026`) 바로 아래에 한 줄 추가. 번호·통계는 자동.
   형식: `저자, "제목", 학술지, 권(호), 페이지, 연월.`  게재승인은 끝에 `(Accept)`, 투고 중은 `(Submitted)`.
-  줄 앞에 `* `를 붙이면 홈 화면 대표 논문에 표시.
+  홈 화면 "최근 SCI(E) 논문"에는 `content/sci-journals.txt`에 적힌 SCIE 학술지의 게재 논문이 최신순으로 6편 자동 표시됩니다. 게재승인·투고 중·Early Access 논문은 빠지며, 권(호)와 연월을 적으면 나타납니다. 처음 게재한 SCIE 학술지는 그 목록에 한 줄 추가하세요.
 - 학회 발표: `content/conferences.txt` (같은 형식, 초청은 맨 앞 `(Invited)`).
 - 뉴스/행사: `content/posts/`에 파일 하나 = 게시글 하나. 위쪽에 `title:`, `date: 2026.10.23`, `board: news` 또는 `events`, `tag: 수상/발표/모집/소식`, 그 아래 `---` 다음 줄부터 본문(HTML). 사진은 `assets/img/posts/`에 넣고 `<img src="assets/img/posts/파일.jpg">`. 목록·상세 페이지·이전/다음 링크는 자동.
 - 구성원: `content/people.json` (졸업 시 groups → alumni 로 옮기기).

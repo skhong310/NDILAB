@@ -1,4 +1,4 @@
-// Home: selected-publications rail arrows (no dependencies)
+// Home: recent-publications rail arrows (no dependencies)
 (function () {
   var rail = document.querySelector('.rail');
   if (!rail) return;
